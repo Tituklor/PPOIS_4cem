@@ -1,0 +1,26 @@
+[
+    {
+        "vin": "12398",
+        "brand": "Polo",
+        "model": "12",
+        "year": 2020,
+        "price": 200000.0,
+        "status": "продан"
+    },
+    {
+        "vin": "98762",
+        "brand": "Geels",
+        "model": "98",
+        "year": 2025,
+        "price": 20000.0,
+        "status": "доступен"
+    },
+    {
+        "vin": "ABC123",
+        "brand": "12",
+        "model": "12",
+        "year": 2020,
+        "price": 23000.0,
+        "status": "доступен"
+    }
+]

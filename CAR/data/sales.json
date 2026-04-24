@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "car_vin": "12365",
+        "client_id": 1,
+        "salesperson_id": 1,
+        "price": 100.0,
+        "date": "12.02.1900",
+        "status": "оформлен"
+    },
+    {
+        "id": 2,
+        "car_vin": "12398",
+        "client_id": 1,
+        "salesperson_id": 1,
+        "price": 2000000.0,
+        "date": "21.04.2026",
+        "status": "оформлен"
+    }
+]
